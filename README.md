@@ -14,7 +14,7 @@ I made it for my nephews, and other students are welcome to use it.
 
 ## How it works
 1. Write your name and choose a topic.
-2. Answer 20 questions, picked from a bank of 1,830.
+2. Answer 20 questions, picked from a bank of 2,479.
 3. After each answer, see if you were right, with the correct answer and a short explanation.
 4. See your score, and share it with your group if you like.
 
